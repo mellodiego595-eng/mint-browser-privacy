@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mint 浏览器隐私政策">
+  <title>Mint 浏览器隐私政策</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color: #28221f; background: #f7f5f1; }
+    body { margin: 0; padding: 32px 16px; }
+    main { max-width: 760px; margin: 0 auto; padding: 32px clamp(20px, 6vw, 56px); background: #fff; border: 1px solid #e8e2dc; border-radius: 20px; box-shadow: 0 12px 40px #30251a0c; }
+    h1 { margin-top: 0; font-size: clamp(1.7rem, 5vw, 2.3rem); }
+    h2 { margin-top: 2rem; font-size: 1.3rem; }
+    h3 { margin-top: 1.5rem; font-size: 1.05rem; }
+    p, li { line-height: 1.8; }
+    a { color: #28784f; overflow-wrap: anywhere; }
+    .notice { padding: 14px 16px; background: #fff4e8; border-radius: 12px; }
+    footer { margin-top: 2.5rem; color: #746d67; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Mint 浏览器隐私政策</h1>
+  <p class="notice"><strong>草稿，尚未生效。</strong>本页面中的翻译服务和数据处理说明仍需结合实际运行请求核实。核实并确定发布日期后，方可作为正式政策使用。</p>
+
+  <h2>适用范围</h2>
+  <p>本政策适用于 Mint 浏览器 HarmonyOS 应用（包名 <code>com.localstudy.qingyubrowser</code>）。网页由 HarmonyOS ArkWeb 组件加载。应用不提供 Chrome 网上应用店的完整扩展兼容能力。</p>
+
+  <h2>我们处理的信息</h2>
+  <h3>浏览器本地数据</h3>
+  <p>书签、固定标签、浏览器设置、扩展脚本与样式，以及浏览历史和最近关闭列表等浏览器状态保存在设备本地应用数据中，用于提供对应功能。浏览器加载网页时，ArkWeb 可能按系统组件的行为保存 Cookie、缓存或网站数据，以维持网站登录状态和网页功能。</p>
+  <p>这些本地数据不会由 Mint 账号功能同步到云端。卸载应用或清除应用数据可能删除这些内容。清理浏览历史列表不会自动删除 Cookie、缓存或网站数据。</p>
+
+  <h3>华为账号</h3>
+  <p>用户选择华为账号登录时，应用通过华为 Account Kit 获取用于识别账号的 OpenID，并保存在本机应用私有目录，用于下次确认本机登录状态。Mint 不通过该功能收集密码、短信验证码或访问令牌，也不提供账号云同步。用户可以在应用中退出登录并清除本机保存的账号标识。</p>
+
+  <h3>网页内容与沉浸式翻译</h3>
+  <p>英文 HTTPS 页面可自动加载随应用提供的沉浸式翻译用户脚本。脚本在网页环境运行，可能读取页面内容以检测语言、显示翻译控件或执行翻译。用户发起翻译后，待翻译文本会发送到脚本当前选用的翻译服务。</p>
+  <p>脚本版本 1.36.5 声明支持多种第三方翻译服务。随包代码中的服务列表包括沉浸式翻译自有域名，以及 Google、Microsoft、DeepL、百度、腾讯、阿里云、火山引擎、OpenAI 等服务域名。代码还包含 Google Analytics Measurement Protocol 统计请求地址，内置默认配置中 telemetry 为开启。实际请求受运行条件、脚本配置和用户选择影响，具体目的地、发送字段和服务商保存期限尚待真机核实。</p>
+  <p>请勿在翻译页面中输入密码、密钥、支付信息或其他敏感内容。网页本身也可能通过 ArkWeb 直接向其网站及网站选择的第三方发送信息，该处理由相应网站负责。</p>
+
+  <h2>信息使用和共享</h2>
+  <p>Mint 使用本地数据运行浏览器功能。网页翻译请求由用户配置或脚本选择的翻译服务处理。除提供所选功能所必需的请求外，Mint 当前不把浏览器书签、固定标签或浏览历史上传到 Mint 自有服务器，也不通过 Mint 账号进行跨设备同步。</p>
+
+  <h2>保存期限和用户控制</h2>
+  <p>本地浏览数据通常保留至用户删除、清除应用数据或卸载应用。用户可在浏览器中管理书签、扩展和浏览数据，并可退出华为账号登录。翻译服务收到的文本如何保存及删除，以实际服务商的政策为准。</p>
+
+  <h2>未成年人</h2>
+  <p>Mint 面向一般用户。监护人应指导未成年人使用浏览器及第三方翻译服务，并避免提交个人敏感信息。</p>
+
+  <h2>联系我们</h2>
+  <p>个人经营者：朱俊超<br>隐私联系邮箱：<a href="mailto:zd16639658215@petalmail.com">zd16639658215@petalmail.com</a><br>生效日期：待正式发布时填写</p>
+  <p>用户可通过上述邮箱咨询个人信息处理、行使相关权利或提出投诉。收到请求后，经营者将根据适用法律和可核实的信息处理。</p>
+
+  <footer>Mint 浏览器隐私政策草稿</footer>
+</main>
+</body>
+</html>
